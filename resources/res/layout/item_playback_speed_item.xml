@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rowSpeedItemContainer"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="@dimen/item_default_speed_width"
+    android:layout_height="@dimen/item_default_speed_height"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/cl_light_grey"
+    app:strokeWidth="1dp">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="14sp"
+        android:gravity="center"
+        android:id="@+id/txtRowSpeedItemName"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fontFamily="@font/iran_yekan_mobile_regular"/>
+</com.google.android.material.card.MaterialCardView>

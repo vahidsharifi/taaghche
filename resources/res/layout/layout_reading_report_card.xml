@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cvReadingReportCard"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="96dp"
+    android:layout_marginLeft="20dp"
+    android:layout_marginTop="2dp"
+    android:layout_marginRight="20dp"
+    android:layout_marginBottom="6dp"
+    app:cardBackgroundColor="@color/cl_lightmode_main"
+    app:cardCornerRadius="12dp"
+    app:layout_constraintTop_toTopOf="parent"/>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgSeekbarDetails"
+        android:layout_width="50dp"
+        android:layout_height="35dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/ic_seekbar_detail"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="18sp"
+        android:textColor="@color/cl_light_mode_main"
+        android:id="@+id/txtSeekbarDetailsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:fontFamily="@font/iran_yekan_mobile_regular"
+        app:layout_constraintLeft_toLeftOf="@+id/imgSeekbarDetails"
+        app:layout_constraintRight_toRightOf="@+id/imgSeekbarDetails"
+        app:layout_constraintTop_toTopOf="@+id/imgSeekbarDetails"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

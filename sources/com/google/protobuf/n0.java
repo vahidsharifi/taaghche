@@ -1,0 +1,239 @@
+package com.google.protobuf;
+
+import com.google.protobuf.InvalidProtocolBufferException;
+import defpackage.jt;
+import java.util.Arrays;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class n0 {
+    public static final n0 f = new n0(0, new int[0], new Object[0], false);
+    public int a;
+    public int[] b;
+    public Object[] c;
+    public int d;
+    public boolean e;
+
+    public n0() {
+        this(0, new int[8], new Object[8], true);
+    }
+
+    public static n0 d(n0 n0Var, n0 n0Var2) {
+        int i = n0Var.a + n0Var2.a;
+        int[] iArrCopyOf = Arrays.copyOf(n0Var.b, i);
+        System.arraycopy(n0Var2.b, 0, iArrCopyOf, n0Var.a, n0Var2.a);
+        Object[] objArrCopyOf = Arrays.copyOf(n0Var.c, i);
+        System.arraycopy(n0Var2.c, 0, objArrCopyOf, n0Var.a, n0Var2.a);
+        return new n0(i, iArrCopyOf, objArrCopyOf, true);
+    }
+
+    public static void f(int i, Object obj, o0 o0Var) {
+        int i2 = i >>> 3;
+        int i3 = i & 7;
+        if (i3 == 0) {
+            ((i) o0Var).j(i2, ((Long) obj).longValue());
+            return;
+        }
+        if (i3 == 1) {
+            ((i) o0Var).f(i2, ((Long) obj).longValue());
+            return;
+        }
+        if (i3 == 2) {
+            ((i) o0Var).b(i2, (jt) obj);
+            return;
+        }
+        if (i3 != 3) {
+            if (i3 != 5) {
+                int i4 = InvalidProtocolBufferException.a;
+                throw new RuntimeException(new InvalidProtocolBufferException.InvalidWireTypeException());
+            }
+            ((i) o0Var).e(i2, ((Integer) obj).intValue());
+            return;
+        }
+        o0Var.getClass();
+        i iVar = (i) o0Var;
+        iVar.a.e0(i2, 3);
+        ((n0) obj).g(o0Var);
+        iVar.a.e0(i2, 4);
+    }
+
+    public final void a() {
+        if (!this.e) {
+            throw new UnsupportedOperationException();
+        }
+    }
+
+    public final int b() {
+        int iJ;
+        int i = this.d;
+        if (i != -1) {
+            return i;
+        }
+        int iB = 0;
+        for (int i2 = 0; i2 < this.a; i2++) {
+            int i3 = this.b[i2];
+            int i4 = i3 >>> 3;
+            int i5 = i3 & 7;
+            if (i5 == 0) {
+                iJ = CodedOutputStream.J(i4, ((Long) this.c[i2]).longValue());
+            } else if (i5 == 1) {
+                ((Long) this.c[i2]).longValue();
+                iJ = CodedOutputStream.r(i4);
+            } else if (i5 == 2) {
+                iJ = CodedOutputStream.m(i4, (jt) this.c[i2]);
+            } else if (i5 == 3) {
+                iB = ((n0) this.c[i2]).b() + (CodedOutputStream.G(i4) * 2) + iB;
+            } else {
+                if (i5 != 5) {
+                    int i6 = InvalidProtocolBufferException.a;
+                    throw new IllegalStateException(new InvalidProtocolBufferException.InvalidWireTypeException());
+                }
+                ((Integer) this.c[i2]).intValue();
+                iJ = CodedOutputStream.q(i4);
+            }
+            iB = iJ + iB;
+        }
+        this.d = iB;
+        return iB;
+    }
+
+    public final boolean c(int i, g gVar) throws InvalidProtocolBufferException.InvalidWireTypeException {
+        int iA;
+        a();
+        int i2 = i >>> 3;
+        int i3 = i & 7;
+        if (i3 == 0) {
+            e(i, Long.valueOf(gVar.s()));
+            return true;
+        }
+        if (i3 == 1) {
+            e(i, Long.valueOf(gVar.p()));
+            return true;
+        }
+        if (i3 == 2) {
+            e(i, gVar.l());
+            return true;
+        }
+        if (i3 != 3) {
+            if (i3 == 4) {
+                return false;
+            }
+            if (i3 != 5) {
+                throw InvalidProtocolBufferException.d();
+            }
+            e(i, Integer.valueOf(gVar.o()));
+            return true;
+        }
+        n0 n0Var = new n0();
+        do {
+            iA = gVar.A();
+            if (iA == 0) {
+                break;
+            }
+        } while (n0Var.c(iA, gVar));
+        gVar.a((i2 << 3) | 4);
+        e(i, n0Var);
+        return true;
+    }
+
+    public final void e(int i, Object obj) {
+        a();
+        int i2 = this.a;
+        int[] iArr = this.b;
+        if (i2 == iArr.length) {
+            int i3 = i2 + (i2 < 4 ? 8 : i2 >> 1);
+            this.b = Arrays.copyOf(iArr, i3);
+            this.c = Arrays.copyOf(this.c, i3);
+        }
+        int[] iArr2 = this.b;
+        int i4 = this.a;
+        iArr2[i4] = i;
+        this.c[i4] = obj;
+        this.a = i4 + 1;
+    }
+
+    public final boolean equals(Object obj) {
+        boolean z;
+        boolean z2;
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || !(obj instanceof n0)) {
+            return false;
+        }
+        n0 n0Var = (n0) obj;
+        int i = this.a;
+        if (i == n0Var.a) {
+            int[] iArr = this.b;
+            int[] iArr2 = n0Var.b;
+            int i2 = 0;
+            while (true) {
+                if (i2 >= i) {
+                    z = true;
+                    break;
+                }
+                if (iArr[i2] != iArr2[i2]) {
+                    z = false;
+                    break;
+                }
+                i2++;
+            }
+            if (z) {
+                Object[] objArr = this.c;
+                Object[] objArr2 = n0Var.c;
+                int i3 = this.a;
+                int i4 = 0;
+                while (true) {
+                    if (i4 >= i3) {
+                        z2 = true;
+                        break;
+                    }
+                    if (!objArr[i4].equals(objArr2[i4])) {
+                        z2 = false;
+                        break;
+                    }
+                    i4++;
+                }
+                if (z2) {
+                    return true;
+                }
+            }
+        }
+        return false;
+    }
+
+    public final void g(o0 o0Var) {
+        if (this.a == 0) {
+            return;
+        }
+        o0Var.getClass();
+        for (int i = 0; i < this.a; i++) {
+            f(this.b[i], this.c[i], o0Var);
+        }
+    }
+
+    public final int hashCode() {
+        int i = this.a;
+        int i2 = (527 + i) * 31;
+        int[] iArr = this.b;
+        int iHashCode = 17;
+        int i3 = 17;
+        for (int i4 = 0; i4 < i; i4++) {
+            i3 = (i3 * 31) + iArr[i4];
+        }
+        int i5 = (i2 + i3) * 31;
+        Object[] objArr = this.c;
+        int i6 = this.a;
+        for (int i7 = 0; i7 < i6; i7++) {
+            iHashCode = (iHashCode * 31) + objArr[i7].hashCode();
+        }
+        return i5 + iHashCode;
+    }
+
+    public n0(int i, int[] iArr, Object[] objArr, boolean z) {
+        this.d = -1;
+        this.a = i;
+        this.b = iArr;
+        this.c = objArr;
+        this.e = z;
+    }
+}

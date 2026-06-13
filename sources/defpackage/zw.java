@@ -1,0 +1,22 @@
+package defpackage;
+
+import android.view.View;
+import androidx.annotation.NonNull;
+import androidx.databinding.Bindable;
+import androidx.databinding.ViewDataBinding;
+import carbon.widget.TextView;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class zw extends ViewDataBinding {
+
+    @NonNull
+    public final TextView a;
+
+    @Bindable
+    public w81 b;
+
+    public zw(Object obj, View view, TextView textView) {
+        super(obj, view, 0);
+        this.a = textView;
+    }
+}

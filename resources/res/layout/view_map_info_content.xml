@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/small_padding"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark"
+        android:gravity="center"
+        android:id="@+id/infoTitleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_primary"
+        android:id="@+id/infoDescText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/micro_padding"/>
+</LinearLayout>

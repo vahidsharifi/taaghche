@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_gravity="center"
+        android:id="@+id/imgIndexProgressCross"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        app:srcCompat="@drawable/ic_downloading_cross"/>
+    <ir.mservices.presentation.components.progress.CircularProgressBar
+        android:layout_gravity="center"
+        android:id="@+id/prgIndexDownloadProgress"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        app:cpb_background_progressbar_color="@color/cl_text_light_2"
+        app:cpb_background_progressbar_width="0.75dp"
+        app:cpb_indeterminate_mode="false"
+        app:cpb_progress_direction="to_right"
+        app:cpb_progress_max="100"
+        app:cpb_progressbar_color="@color/cl_taaghche_light"
+        app:cpb_progressbar_width="1.5dp"
+        app:cpb_round_border="true"/>
+</FrameLayout>

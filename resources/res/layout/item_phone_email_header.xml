@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:clipToPadding="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textColor="@color/text_dark"
+        android:gravity="center_horizontal"
+        android:id="@+id/header"
+        android:paddingLeft="@dimen/xlarge_padding"
+        android:paddingTop="@dimen/large_padding"
+        android:paddingRight="@dimen/xlarge_padding"
+        android:paddingBottom="@dimen/large_padding"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""/>
+</FrameLayout>

@@ -1,0 +1,113 @@
+package defpackage;
+
+import android.content.Context;
+import android.graphics.Rect;
+import android.view.MenuItem;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.AdapterView;
+import android.widget.FrameLayout;
+import android.widget.HeaderViewListAdapter;
+import android.widget.ListAdapter;
+import android.widget.PopupWindow;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.appcompat.view.menu.CascadingMenuPopup;
+import androidx.appcompat.view.menu.MenuAdapter;
+import androidx.appcompat.view.menu.MenuBuilder;
+import androidx.appcompat.view.menu.MenuItemImpl;
+import androidx.appcompat.view.menu.MenuPresenter;
+import androidx.appcompat.view.menu.MenuView;
+import androidx.appcompat.view.menu.ShowableListMenu;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class o22 implements ShowableListMenu, MenuPresenter, AdapterView.OnItemClickListener {
+    public Rect a;
+
+    public static int b(ListAdapter listAdapter, Context context, int i) {
+        int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(0, 0);
+        int iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(0, 0);
+        int count = listAdapter.getCount();
+        FrameLayout frameLayout = null;
+        View view = null;
+        int i2 = 0;
+        int i3 = 0;
+        for (int i4 = 0; i4 < count; i4++) {
+            int itemViewType = listAdapter.getItemViewType(i4);
+            if (itemViewType != i3) {
+                view = null;
+                i3 = itemViewType;
+            }
+            if (frameLayout == null) {
+                frameLayout = new FrameLayout(context);
+            }
+            view = listAdapter.getView(i4, view, frameLayout);
+            view.measure(iMakeMeasureSpec, iMakeMeasureSpec2);
+            int measuredWidth = view.getMeasuredWidth();
+            if (measuredWidth >= i) {
+                return i;
+            }
+            if (measuredWidth > i2) {
+                i2 = measuredWidth;
+            }
+        }
+        return i2;
+    }
+
+    public static boolean j(MenuBuilder menuBuilder) {
+        int size = menuBuilder.size();
+        for (int i = 0; i < size; i++) {
+            MenuItem item = menuBuilder.getItem(i);
+            if (item.isVisible() && item.getIcon() != null) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public abstract void a(MenuBuilder menuBuilder);
+
+    public abstract void c(View view);
+
+    @Override // androidx.appcompat.view.menu.MenuPresenter
+    public final boolean collapseItemActionView(MenuBuilder menuBuilder, MenuItemImpl menuItemImpl) {
+        return false;
+    }
+
+    public abstract void d(boolean z);
+
+    public abstract void e(int i);
+
+    @Override // androidx.appcompat.view.menu.MenuPresenter
+    public final boolean expandItemActionView(MenuBuilder menuBuilder, MenuItemImpl menuItemImpl) {
+        return false;
+    }
+
+    public abstract void f(int i);
+
+    public abstract void g(PopupWindow.OnDismissListener onDismissListener);
+
+    @Override // androidx.appcompat.view.menu.MenuPresenter
+    public final int getId() {
+        return 0;
+    }
+
+    @Override // androidx.appcompat.view.menu.MenuPresenter
+    public final MenuView getMenuView(ViewGroup viewGroup) {
+        throw new UnsupportedOperationException("MenuPopups manage their own views");
+    }
+
+    public abstract void h(boolean z);
+
+    public abstract void i(int i);
+
+    @Override // androidx.appcompat.view.menu.MenuPresenter
+    public final void initForMenu(@NonNull Context context, @Nullable MenuBuilder menuBuilder) {
+    }
+
+    @Override // android.widget.AdapterView.OnItemClickListener
+    public final void onItemClick(AdapterView<?> adapterView, View view, int i, long j) {
+        ListAdapter listAdapter = (ListAdapter) adapterView.getAdapter();
+        (listAdapter instanceof HeaderViewListAdapter ? (MenuAdapter) ((HeaderViewListAdapter) listAdapter).getWrappedAdapter() : (MenuAdapter) listAdapter).mAdapterMenu.performItemAction((MenuItem) listAdapter.getItem(i), this, (this instanceof CascadingMenuPopup) ^ true ? 0 : 4);
+    }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<epubconfig>
+    <font name="Nazanintar" linespace="0" max="40" min="10" size="20" />
+    <padding bottom="5" left="32dp" right="32dp" top="0" />
+</epubconfig>

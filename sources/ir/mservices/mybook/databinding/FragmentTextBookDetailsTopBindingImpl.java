@@ -1,0 +1,146 @@
+package ir.mservices.mybook.databinding;
+
+import android.util.SparseIntArray;
+import android.view.View;
+import android.widget.HorizontalScrollView;
+import android.widget.LinearLayout;
+import android.widget.RelativeLayout;
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+import androidx.databinding.DataBindingComponent;
+import androidx.databinding.ViewDataBinding;
+import androidx.lifecycle.LifecycleOwner;
+import defpackage.dk3;
+import ir.mservices.mybook.R;
+import ir.mservices.presentation.BookCoverImageView;
+import ir.mservices.presentation.TextView;
+import ir.mservices.presentation.purchase.ButtonProgressBar;
+import ir.mservices.presentation.purchase.InfinityRowBtnProgressBar;
+import ir.mservices.presentation.purchase.SampleProgressBar;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class FragmentTextBookDetailsTopBindingImpl extends FragmentTextBookDetailsTopBinding {
+
+    @Nullable
+    private static final ViewDataBinding.IncludedLayouts sIncludes;
+
+    @Nullable
+    private static final SparseIntArray sViewsWithIds;
+    private long mDirtyFlags;
+
+    static {
+        ViewDataBinding.IncludedLayouts includedLayouts = new ViewDataBinding.IncludedLayouts(21);
+        sIncludes = includedLayouts;
+        includedLayouts.setIncludes(0, new String[]{"layout_text_top_detail"}, new int[]{1}, new int[]{R.layout.layout_text_top_detail});
+        SparseIntArray sparseIntArray = new SparseIntArray();
+        sViewsWithIds = sparseIntArray;
+        sparseIntArray.put(R.id.bookDetailsBookCover, 2);
+        sparseIntArray.put(R.id.bookDetailsTitle, 3);
+        sparseIntArray.put(R.id.bookDetailsAuthorScrollPanel, 4);
+        sparseIntArray.put(R.id.bookDetailsAuthorScroll, 5);
+        sparseIntArray.put(R.id.bookDetailsAuthorLinearLayout, 6);
+        sparseIntArray.put(R.id.bookDetailsButtonsBar, 7);
+        sparseIntArray.put(R.id.firstRowPanel, 8);
+        sparseIntArray.put(R.id.bookDetailsBuyOriginTextBtn, 9);
+        sparseIntArray.put(R.id.textBookDetailsInfinityDownloadBtnInUserSubscription, 10);
+        sparseIntArray.put(R.id.textSecondRowPanel, 11);
+        sparseIntArray.put(R.id.textBookDetailsBuyInfinityBtn, 12);
+        sparseIntArray.put(R.id.textBookDetailsInfinityDownloadBtnInUserNotSubscription, 13);
+        sparseIntArray.put(R.id.textBookDetailsDownloadSampleTextBtn, 14);
+        sparseIntArray.put(R.id.ownerBookPanel, 15);
+        sparseIntArray.put(R.id.priceTitle, 16);
+        sparseIntArray.put(R.id.bookDetailsMessageText, 17);
+        sparseIntArray.put(R.id.divider_under_btns, 18);
+        sparseIntArray.put(R.id.corresponding_panel, 19);
+        sparseIntArray.put(R.id.layout_download_infinity, 20);
+    }
+
+    public FragmentTextBookDetailsTopBindingImpl(@Nullable DataBindingComponent dataBindingComponent, @NonNull View view) {
+        this(dataBindingComponent, view, ViewDataBinding.mapBindings(dataBindingComponent, view, 21, sIncludes, sViewsWithIds));
+    }
+
+    private boolean onChangeShareAndRatingBarPanel(LayoutTextTopDetailBinding layoutTextTopDetailBinding, int i) {
+        if (i != 0) {
+            return false;
+        }
+        synchronized (this) {
+            this.mDirtyFlags |= 1;
+        }
+        return true;
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public void executeBindings() {
+        long j;
+        synchronized (this) {
+            j = this.mDirtyFlags;
+            this.mDirtyFlags = 0L;
+        }
+        dk3 dk3Var = this.mTextBookDetailTopCellViewHolder;
+        if ((j & 6) != 0) {
+            this.shareAndRatingBarPanel.setTextBookDetailTopCellViewHolder(dk3Var);
+        }
+        ViewDataBinding.executeBindingsOn(this.shareAndRatingBarPanel);
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public boolean hasPendingBindings() {
+        synchronized (this) {
+            if (this.mDirtyFlags != 0) {
+                return true;
+            }
+            return this.shareAndRatingBarPanel.hasPendingBindings();
+        }
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public void invalidateAll() {
+        synchronized (this) {
+            this.mDirtyFlags = 4L;
+        }
+        this.shareAndRatingBarPanel.invalidateAll();
+        requestRebind();
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public boolean onFieldChange(int i, Object obj, int i2) {
+        if (i != 0) {
+            return false;
+        }
+        return onChangeShareAndRatingBarPanel((LayoutTextTopDetailBinding) obj, i2);
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public void setLifecycleOwner(@Nullable LifecycleOwner lifecycleOwner) {
+        super.setLifecycleOwner(lifecycleOwner);
+        this.shareAndRatingBarPanel.setLifecycleOwner(lifecycleOwner);
+    }
+
+    @Override // ir.mservices.mybook.databinding.FragmentTextBookDetailsTopBinding
+    public void setTextBookDetailTopCellViewHolder(@Nullable dk3 dk3Var) {
+        this.mTextBookDetailTopCellViewHolder = dk3Var;
+        synchronized (this) {
+            this.mDirtyFlags |= 2;
+        }
+        notifyPropertyChanged(2);
+        super.requestRebind();
+    }
+
+    @Override // androidx.databinding.ViewDataBinding
+    public boolean setVariable(int i, @Nullable Object obj) {
+        if (2 != i) {
+            return false;
+        }
+        setTextBookDetailTopCellViewHolder((dk3) obj);
+        return true;
+    }
+
+    private FragmentTextBookDetailsTopBindingImpl(DataBindingComponent dataBindingComponent, View view, Object[] objArr) {
+        super(dataBindingComponent, view, 1, (LinearLayout) objArr[6], (HorizontalScrollView) objArr[5], (RelativeLayout) objArr[4], (BookCoverImageView) objArr[2], (RelativeLayout) objArr[7], (ButtonProgressBar) objArr[9], (TextView) objArr[17], (TextView) objArr[3], (RelativeLayout) objArr[0], (LinearLayout) objArr[19], (View) objArr[18], (LinearLayout) objArr[8], (InfinityRowBtnProgressBar) objArr[20], (LinearLayout) objArr[15], (TextView) objArr[16], (LayoutTextTopDetailBinding) objArr[1], (ButtonProgressBar) objArr[12], (SampleProgressBar) objArr[14], (ButtonProgressBar) objArr[13], (ButtonProgressBar) objArr[10], (LinearLayout) objArr[11]);
+        this.mDirtyFlags = -1L;
+        this.bookDetailsTopCellLayout.setTag(null);
+        setContainedBinding(this.shareAndRatingBarPanel);
+        setRootTag(view);
+        invalidateAll();
+    }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ir.mservices.presentation.components.CustomListView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/endlessFragment_List"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:cacheColorHint="@color/background_color"
+    android:divider="@null"
+    android:dividerHeight="0dp"
+    android:smoothScrollbar="true"/>

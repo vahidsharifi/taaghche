@@ -1,0 +1,61 @@
+package com.google.android.material.internal;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import android.util.SparseIntArray;
+import androidx.annotation.NonNull;
+import androidx.annotation.RestrictTo;
+
+/* JADX INFO: loaded from: classes2.dex */
+@RestrictTo({RestrictTo.Scope.LIBRARY_GROUP})
+public class ParcelableSparseIntArray extends SparseIntArray implements Parcelable {
+    public static final Parcelable.Creator<ParcelableSparseIntArray> CREATOR = new a();
+
+    public static class a implements Parcelable.Creator<ParcelableSparseIntArray> {
+        @Override // android.os.Parcelable.Creator
+        @NonNull
+        public final ParcelableSparseIntArray createFromParcel(@NonNull Parcel parcel) {
+            int i = parcel.readInt();
+            ParcelableSparseIntArray parcelableSparseIntArray = new ParcelableSparseIntArray(i);
+            int[] iArr = new int[i];
+            int[] iArr2 = new int[i];
+            parcel.readIntArray(iArr);
+            parcel.readIntArray(iArr2);
+            for (int i2 = 0; i2 < i; i2++) {
+                parcelableSparseIntArray.put(iArr[i2], iArr2[i2]);
+            }
+            return parcelableSparseIntArray;
+        }
+
+        @Override // android.os.Parcelable.Creator
+        @NonNull
+        public final ParcelableSparseIntArray[] newArray(int i) {
+            return new ParcelableSparseIntArray[i];
+        }
+    }
+
+    public ParcelableSparseIntArray() {
+    }
+
+    @Override // android.os.Parcelable
+    public final int describeContents() {
+        return 0;
+    }
+
+    @Override // android.os.Parcelable
+    public final void writeToParcel(@NonNull Parcel parcel, int i) {
+        int[] iArr = new int[size()];
+        int[] iArr2 = new int[size()];
+        for (int i2 = 0; i2 < size(); i2++) {
+            iArr[i2] = keyAt(i2);
+            iArr2[i2] = valueAt(i2);
+        }
+        parcel.writeInt(size());
+        parcel.writeIntArray(iArr);
+        parcel.writeIntArray(iArr2);
+    }
+
+    public ParcelableSparseIntArray(int i) {
+        super(i);
+    }
+}

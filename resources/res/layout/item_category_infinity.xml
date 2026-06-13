@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:background="@drawable/design_box_bg_gradient"
+    android:paddingTop="@dimen/new_half_large_padding"
+    android:paddingBottom="@dimen/new_half_large_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>

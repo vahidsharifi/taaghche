@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/quotesLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:id="@+id/headerCommentsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="@dimen/new_large_padding"
+        android:layout_marginTop="@dimen/new_large_padding"
+        android:layout_marginRight="@dimen/new_large_padding">
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_large"
+            android:textColor="@color/text_dark"
+            android:layout_gravity="right"
+            android:id="@+id/quotesTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/quotes_from_book"
+            app:isBold="true"/>
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_small"
+            android:textColor="@color/text_secondary"
+            android:layout_gravity="left"
+            android:id="@+id/moreQuotes"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/more"/>
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/quote_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <View
+        android:id="@+id/divider_under_qoute"
+        android:background="@color/divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_divider"
+        android:layout_marginLeft="@dimen/new_large_padding"
+        android:layout_marginRight="@dimen/new_large_padding"/>
+</LinearLayout>

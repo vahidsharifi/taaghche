@@ -1,0 +1,30 @@
+package com.google.android.gms.common.util;
+
+import androidx.annotation.NonNull;
+import com.google.android.gms.common.annotation.KeepForSdk;
+import defpackage.i0;
+import java.util.HashMap;
+
+/* JADX INFO: loaded from: classes2.dex */
+@KeepForSdk
+public class MapUtils {
+    @KeepForSdk
+    public static void writeStringMapToJson(@NonNull StringBuilder sb, @NonNull HashMap<String, String> map) {
+        sb.append("{");
+        boolean z = true;
+        for (String str : map.keySet()) {
+            if (!z) {
+                sb.append(",");
+            }
+            String str2 = map.get(str);
+            i0.c(sb, "\"", str, "\":");
+            if (str2 == null) {
+                sb.append("null");
+            } else {
+                i0.c(sb, "\"", str2, "\"");
+            }
+            z = false;
+        }
+        sb.append("}");
+    }
+}

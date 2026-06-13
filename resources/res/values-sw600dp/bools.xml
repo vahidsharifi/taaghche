@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="carbon_isPhone">false</bool>
+    <bool name="isTablet">true</bool>
+    <bool name="landscape_only">false</bool>
+</resources>

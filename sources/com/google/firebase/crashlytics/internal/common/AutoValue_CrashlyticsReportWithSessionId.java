@@ -1,0 +1,54 @@
+package com.google.firebase.crashlytics.internal.common;
+
+import com.google.firebase.crashlytics.internal.model.CrashlyticsReport;
+import defpackage.h0;
+import defpackage.p12;
+
+/* JADX INFO: loaded from: classes2.dex */
+final class AutoValue_CrashlyticsReportWithSessionId extends CrashlyticsReportWithSessionId {
+    private final CrashlyticsReport report;
+    private final String sessionId;
+
+    public AutoValue_CrashlyticsReportWithSessionId(CrashlyticsReport crashlyticsReport, String str) {
+        if (crashlyticsReport == null) {
+            throw new NullPointerException("Null report");
+        }
+        this.report = crashlyticsReport;
+        if (str == null) {
+            throw new NullPointerException("Null sessionId");
+        }
+        this.sessionId = str;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (!(obj instanceof CrashlyticsReportWithSessionId)) {
+            return false;
+        }
+        CrashlyticsReportWithSessionId crashlyticsReportWithSessionId = (CrashlyticsReportWithSessionId) obj;
+        return this.report.equals(crashlyticsReportWithSessionId.getReport()) && this.sessionId.equals(crashlyticsReportWithSessionId.getSessionId());
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.common.CrashlyticsReportWithSessionId
+    public CrashlyticsReport getReport() {
+        return this.report;
+    }
+
+    @Override // com.google.firebase.crashlytics.internal.common.CrashlyticsReportWithSessionId
+    public String getSessionId() {
+        return this.sessionId;
+    }
+
+    public int hashCode() {
+        return ((this.report.hashCode() ^ 1000003) * 1000003) ^ this.sessionId.hashCode();
+    }
+
+    public String toString() {
+        StringBuilder sbA = p12.a("CrashlyticsReportWithSessionId{report=");
+        sbA.append(this.report);
+        sbA.append(", sessionId=");
+        return h0.a(sbA, this.sessionId, "}");
+    }
+}

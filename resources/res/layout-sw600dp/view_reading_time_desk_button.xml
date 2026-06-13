@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/flReadingDeskButtonContainer"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/clReadingDeskButtonContainer"
+        android:background="@drawable/bg_rect_cornered_button"
+        android:focusable="true"
+        android:clickable="true"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="12sp"
+            android:textColor="@color/cl_taaghche_light"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/txtReadingDeskButtonText"
+            android:paddingTop="3dp"
+            android:paddingBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/add_to_read_book"
+            android:fontFamily="@font/iran_yekan_mobile_regular"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_gravity="center_vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_extra_large"
+        android:textColor="@color/green"
+        android:gravity="center"
+        android:id="@+id/txtNewFeaturesTitle"
+        android:background="@color/library_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/action_bar_height"
+        android:text="@string/new_features"/>
+    <ListView
+        android:id="@+id/listFeatures"
+        android:background="@color/transparent"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/transparent"
+        android:layout_above="@+id/btnCloseFeatures"
+        android:layout_below="@+id/txtNewFeaturesTitle"/>
+    <ir.mservices.presentation.views.Button
+        android:id="@+id/btnCloseFeatures"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/close"
+        android:layout_alignParentBottom="true"/>
+</RelativeLayout>

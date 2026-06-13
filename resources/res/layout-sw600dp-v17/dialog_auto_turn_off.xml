@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="40dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    style="@style/PlayerDialogTheme">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/clAutoTurnOffDialogContainer"
+        android:paddingBottom="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatTextView
+            android:textSize="18sp"
+            android:gravity="center_horizontal"
+            android:id="@+id/txtDialogPlaybackSpeedTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="@string/auto_turn_off_title"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            app:fontFamily="@font/iran_yekan_mobile_bold"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvAutoTurnOff"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"/>
+    </LinearLayout>
+</FrameLayout>

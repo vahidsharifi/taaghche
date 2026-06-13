@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <FrameLayout
+        android:gravity="center"
+        android:id="@+id/contentFragmentBack"
+        android:background="@color/tab_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/action_bar_height">
+        <ImageView
+            android:layout_gravity="right"
+            android:background="@drawable/design_action_bar_item_background"
+            android:layout_width="@dimen/action_bar_height"
+            android:layout_height="@dimen/action_bar_height"
+            android:src="@drawable/ic_line_arrow_left_white"
+            android:scaleType="centerInside"
+            android:contentDescription="@null"/>
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:id="@+id/contentFragmentTitle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/action_bar_height"
+            android:layout_marginRight="@dimen/action_bar_height"/>
+    </FrameLayout>
+    <ir.mservices.presentation.views.PagerSlidingTabStrip
+        android:textSize="@dimen/tab_text_size"
+        android:textColor="@color/tab_text_color"
+        android:id="@+id/swipe_list_pager_indicator"
+        android:background="@color/tab_background"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_btn"
+        app:pstsDividerColor="#00000000"
+        app:pstsIndicatorColor="@color/tab_indicator_color"
+        app:pstsIndicatorHeight="2dp"
+        app:pstsShouldExpand="true"
+        app:pstsUnderlineHeight="0dp"/>
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/swipe_list_pager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:id="@+id/actionBar"
+    android:tag="layout/select_interest_loggin_actionbar_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_gravity="top|right"
+        android:id="@+id/actionBarLeftClose"
+        android:padding="18dp"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_close_black"
+        android:contentDescription="@string/return_back"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_semi_large"
+        android:textColor="@color/text_dark"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/txtTitle"
+        android:paddingLeft="@dimen/new_large_padding"
+        android:paddingRight="@dimen/new_large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/new_small_padding"
+        android:maxLines="2"
+        app:isBold="true"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_dark"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/txtSubTitle"
+        android:paddingLeft="@dimen/new_large_padding"
+        android:paddingRight="@dimen/new_large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/new_small_padding"
+        android:maxLines="1"
+        app:isBold="false"/>
+</carbon.widget.LinearLayout>

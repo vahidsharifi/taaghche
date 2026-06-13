@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:id="@+id/layout_corresponding"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="65dp">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/leftArrow"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:layout_marginLeft="@dimen/new_medium_padding"
+        android:layout_marginRight="@dimen/new_medium_padding"
+        android:src="@drawable/ic_arrow_left_green"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_medium"
+        android:textColor="@color/green"
+        android:id="@+id/layout_corresponding_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/new_small_padding"
+        android:text="@string/download_from_infinity"
+        android:layout_weight="1"/>
+    <ImageView
+        android:id="@+id/layout_corresponding_image"
+        android:visibility="visible"
+        android:layout_width="22dp"
+        android:layout_height="22dp"
+        android:layout_marginRight="@dimen/new_large_padding"
+        app:srcCompat="@drawable/ic_category_ebook"/>
+</LinearLayout>

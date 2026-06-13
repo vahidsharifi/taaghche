@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@android:id/empty"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/categoryItemRetryBtn"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/action_bar_height"
+        android:src="@drawable/design_refresh_dark"
+        android:scaleType="centerInside"
+        android:contentDescription="@null"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_medium"
+        android:textColor="@color/text_secondary"
+        android:id="@+id/categoriesItemTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/micro_padding"
+        android:text="@string/network_error"/>
+</LinearLayout>

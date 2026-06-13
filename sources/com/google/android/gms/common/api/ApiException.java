@@ -1,0 +1,38 @@
+package com.google.android.gms.common.api;
+
+import androidx.annotation.NonNull;
+import androidx.annotation.Nullable;
+
+/* JADX INFO: loaded from: classes.dex */
+public class ApiException extends Exception {
+
+    @NonNull
+    @Deprecated
+    public final Status a;
+
+    public ApiException(@NonNull Status status) {
+        int statusCode = status.getStatusCode();
+        String statusMessage = status.getStatusMessage() != null ? status.getStatusMessage() : "";
+        StringBuilder sb = new StringBuilder(String.valueOf(statusMessage).length() + 13);
+        sb.append(statusCode);
+        sb.append(": ");
+        sb.append(statusMessage);
+        super(sb.toString());
+        this.a = status;
+    }
+
+    @NonNull
+    public Status getStatus() {
+        return this.a;
+    }
+
+    public int getStatusCode() {
+        return this.a.getStatusCode();
+    }
+
+    @Nullable
+    @Deprecated
+    public String getStatusMessage() {
+        return this.a.getStatusMessage();
+    }
+}

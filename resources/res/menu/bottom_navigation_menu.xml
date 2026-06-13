@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/bottom_navigation_profile"
+        android:id="@+id/bottom_navigation_profile"
+        android:title="@string/bottom_navigation_profile"/>
+    <item
+        android:icon="@drawable/bottom_navigation_search"
+        android:id="@+id/bottom_navigation_search"
+        android:title="@string/bottom_navigation_search"/>
+    <item
+        android:icon="@drawable/bottom_navigation_library"
+        android:id="@+id/bottom_navigation_library"
+        android:title="@string/bottom_navigation_library"/>
+    <item
+        android:icon="@drawable/bottom_navigation_unlimited"
+        android:id="@+id/bottom_navigation_unlimited"
+        android:title="@string/bottom_navigation_unlimited"/>
+    <item
+        android:icon="@drawable/bottom_navigation_store"
+        android:id="@+id/bottom_navigation_store"
+        android:title="@string/bottom_navigation_store"/>
+</menu>

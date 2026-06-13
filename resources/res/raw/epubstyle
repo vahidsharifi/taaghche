@@ -1,0 +1,8 @@
+sup {
+font-size:smaller;
+vertical-align:super
+}
+
+b {
+font-weight:bold
+}

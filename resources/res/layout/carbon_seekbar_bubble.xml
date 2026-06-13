@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/carbon_popupContainer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <carbon.widget.FrameLayout
+        android:id="@+id/carbon_bubble"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:carbon_inAnimation="fade"
+        app:carbon_outAnimation="fade">
+        <carbon.widget.ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@raw/carbon_bubble"
+            app:carbon_tint="?attr/colorAccent"/>
+        <carbon.widget.TextView
+            android:textAppearance="?attr/carbon_textAppearanceBody1Inverse"
+            android:textSize="10sp"
+            android:gravity="center"
+            android:id="@+id/carbon_label"
+            android:layout_width="26dp"
+            android:layout_height="26dp"
+            android:maxLines="1"/>
+    </carbon.widget.FrameLayout>
+</carbon.widget.FrameLayout>

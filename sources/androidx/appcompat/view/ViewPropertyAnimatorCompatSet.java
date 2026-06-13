@@ -1,0 +1,126 @@
+package androidx.appcompat.view;
+
+import android.view.View;
+import android.view.animation.Interpolator;
+import androidx.annotation.RestrictTo;
+import androidx.core.view.ViewPropertyAnimatorCompat;
+import androidx.core.view.ViewPropertyAnimatorListener;
+import androidx.core.view.ViewPropertyAnimatorListenerAdapter;
+import java.util.ArrayList;
+import java.util.Iterator;
+
+/* JADX INFO: loaded from: classes.dex */
+@RestrictTo({RestrictTo.Scope.LIBRARY_GROUP_PREFIX})
+public class ViewPropertyAnimatorCompatSet {
+    private Interpolator mInterpolator;
+    private boolean mIsStarted;
+    public ViewPropertyAnimatorListener mListener;
+    private long mDuration = -1;
+    private final ViewPropertyAnimatorListenerAdapter mProxyListener = new a();
+    public final ArrayList<ViewPropertyAnimatorCompat> mAnimators = new ArrayList<>();
+
+    public class a extends ViewPropertyAnimatorListenerAdapter {
+        public boolean a = false;
+        public int b = 0;
+
+        public a() {
+        }
+
+        @Override // androidx.core.view.ViewPropertyAnimatorListenerAdapter, androidx.core.view.ViewPropertyAnimatorListener
+        public final void onAnimationEnd(View view) {
+            int i = this.b + 1;
+            this.b = i;
+            if (i == ViewPropertyAnimatorCompatSet.this.mAnimators.size()) {
+                ViewPropertyAnimatorListener viewPropertyAnimatorListener = ViewPropertyAnimatorCompatSet.this.mListener;
+                if (viewPropertyAnimatorListener != null) {
+                    viewPropertyAnimatorListener.onAnimationEnd(null);
+                }
+                this.b = 0;
+                this.a = false;
+                ViewPropertyAnimatorCompatSet.this.onAnimationsEnded();
+            }
+        }
+
+        @Override // androidx.core.view.ViewPropertyAnimatorListenerAdapter, androidx.core.view.ViewPropertyAnimatorListener
+        public final void onAnimationStart(View view) {
+            if (this.a) {
+                return;
+            }
+            this.a = true;
+            ViewPropertyAnimatorListener viewPropertyAnimatorListener = ViewPropertyAnimatorCompatSet.this.mListener;
+            if (viewPropertyAnimatorListener != null) {
+                viewPropertyAnimatorListener.onAnimationStart(null);
+            }
+        }
+    }
+
+    public void cancel() {
+        if (this.mIsStarted) {
+            Iterator<ViewPropertyAnimatorCompat> it = this.mAnimators.iterator();
+            while (it.hasNext()) {
+                it.next().cancel();
+            }
+            this.mIsStarted = false;
+        }
+    }
+
+    public void onAnimationsEnded() {
+        this.mIsStarted = false;
+    }
+
+    public ViewPropertyAnimatorCompatSet play(ViewPropertyAnimatorCompat viewPropertyAnimatorCompat) {
+        if (!this.mIsStarted) {
+            this.mAnimators.add(viewPropertyAnimatorCompat);
+        }
+        return this;
+    }
+
+    public ViewPropertyAnimatorCompatSet playSequentially(ViewPropertyAnimatorCompat viewPropertyAnimatorCompat, ViewPropertyAnimatorCompat viewPropertyAnimatorCompat2) {
+        this.mAnimators.add(viewPropertyAnimatorCompat);
+        viewPropertyAnimatorCompat2.setStartDelay(viewPropertyAnimatorCompat.getDuration());
+        this.mAnimators.add(viewPropertyAnimatorCompat2);
+        return this;
+    }
+
+    public ViewPropertyAnimatorCompatSet setDuration(long j) {
+        if (!this.mIsStarted) {
+            this.mDuration = j;
+        }
+        return this;
+    }
+
+    public ViewPropertyAnimatorCompatSet setInterpolator(Interpolator interpolator) {
+        if (!this.mIsStarted) {
+            this.mInterpolator = interpolator;
+        }
+        return this;
+    }
+
+    public ViewPropertyAnimatorCompatSet setListener(ViewPropertyAnimatorListener viewPropertyAnimatorListener) {
+        if (!this.mIsStarted) {
+            this.mListener = viewPropertyAnimatorListener;
+        }
+        return this;
+    }
+
+    public void start() {
+        if (this.mIsStarted) {
+            return;
+        }
+        for (ViewPropertyAnimatorCompat viewPropertyAnimatorCompat : this.mAnimators) {
+            long j = this.mDuration;
+            if (j >= 0) {
+                viewPropertyAnimatorCompat.setDuration(j);
+            }
+            Interpolator interpolator = this.mInterpolator;
+            if (interpolator != null) {
+                viewPropertyAnimatorCompat.setInterpolator(interpolator);
+            }
+            if (this.mListener != null) {
+                viewPropertyAnimatorCompat.setListener(this.mProxyListener);
+            }
+            viewPropertyAnimatorCompat.start();
+        }
+        this.mIsStarted = true;
+    }
+}

@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppBaseTheme" parent="@android:style/Theme.Holo.Light.DarkActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="AppTheme.AppBarOverlay" parent="@style/ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="BottomNavigationViewTextStyle" parent="">
+        <item name="android:fontFamily">@font/nazanintar</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="CustomBottomSheetDialogTheme" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="bottomSheetStyle">@style/CustomBottomSheetStyle</item>
+    </style>
+    <style name="CustomBottomSheetStyle" parent="@style/Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogAnimation" parent="">
+        <item name="android:windowEnterAnimation">@anim/slide_up</item>
+        <item name="android:windowExitAnimation">@anim/slide_down</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogAnimationFade" parent="">
+        <item name="android:windowEnterAnimation">@anim/fade_in</item>
+        <item name="android:windowExitAnimation">@anim/fade_out</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogAnimationSlideHorizontal" parent="">
+        <item name="android:windowEnterAnimation">@anim/slide_in_from_right</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_to_right</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogAnimationVertical" parent="">
+        <item name="android:windowEnterAnimation">@anim/slide_in_vertical</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_vertical</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogAnimationVerticalScale" parent="">
+        <item name="android:windowEnterAnimation">@anim/slide_in_vertical_scale</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_vertical_scale</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="DialogNoAnimation" parent="">
+        <item name="android:windowEnterAnimation">@anim/no_animation</item>
+        <item name="android:windowExitAnimation">@anim/no_animation</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="LoginBottomSheetStyle" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">0x10</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="bottomSheetStyle">@style/LoginBottomSheetStyle</item>
+    </style>
+    <style name="MyDropDown" parent="@android:style/Widget.ListView.DropDown">
+        <item name="android:listSelector">@android:color/transparent</item>
+        <item name="android:divider">@color/endless_spinner_divider</item>
+        <item name="android:dividerHeight">0.5dp</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="NoFloating" parent="@style/Theme.AppCompat.Light.Dialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="OtpWidget" parent="">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="OtpWidget.OtpView" parent="@style/Widget.AppCompat.EditText">
+        <item name="android:background">@null</item>
+        <item name="android:minHeight">0dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PlayerBottomSheetDialogTheme" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="bottomSheetStyle">@style/AppModalStyle</item>
+    </style>
+    <style name="PlayerDialogTheme" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowSoftInputMode">0x20</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PopupAnimation" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/popup_in</item>
+        <item name="android:windowExitAnimation">@anim/popup_out</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="PopupWindowAnimation" parent="">
+        <item name="android:windowEnterAnimation">@anim/slide_in_vertical</item>
+        <item name="android:windowExitAnimation">@anim/slide_out_vertical</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="ReadingDeskDialogTheme" parent="@android:style/Theme.Holo.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowTitleStyle">@null</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.Dialog</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowSoftInputMode">0x20</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="ReadingTimeBottomSheetDialogTheme" parent="@style/Theme.Design.Light.BottomSheetDialog">
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">0x14</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="bottomSheetStyle">@style/AppModalStyle</item>
+    </style>
+    <style name="RegisterTheme" parent="@style/Theme.AppCompat.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="SeekBarColor" parent="@style/Widget.AppCompat.SeekBar">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="colorAccent">@color/cl_taaghche_light</item>
+    </style>
+    <style name="SpinKitView" parent="">
+        <item name="android:maxWidth">36dp</item>
+        <item name="android:maxHeight">36dp</item>
+        <item name="android:indeterminateOnly">true</item>
+        <item name="android:minWidth">36dp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="SpinKitView.ChasingDots" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ChasingDots</item>
+    </style>
+    <style name="SpinKitView.Circle" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Circle</item>
+    </style>
+    <style name="SpinKitView.CubeGrid" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">CubeGrid</item>
+    </style>
+    <style name="SpinKitView.DoubleBounce" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">DoubleBounce</item>
+    </style>
+    <style name="SpinKitView.FadingCircle" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FadingCircle</item>
+    </style>
+    <style name="SpinKitView.FoldingCube" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FoldingCube</item>
+    </style>
+    <style name="SpinKitView.Large" parent="@style/SpinKitView">
+        <item name="android:maxWidth">76dp</item>
+        <item name="android:maxHeight">76dp</item>
+        <item name="android:minWidth">76dp</item>
+        <item name="android:minHeight">76dp</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="SpinKitView.Large.ChasingDots" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ChasingDots</item>
+    </style>
+    <style name="SpinKitView.Large.Circle" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Circle</item>
+    </style>
+    <style name="SpinKitView.Large.CubeGrid" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">CubeGrid</item>
+    </style>
+    <style name="SpinKitView.Large.DoubleBounce" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">DoubleBounce</item>
+    </style>
+    <style name="SpinKitView.Large.FadingCircle" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FadingCircle</item>
+    </style>
+    <style name="SpinKitView.Large.FoldingCube" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FoldingCube</item>
+    </style>
+    <style name="SpinKitView.Large.MultiplePulse" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulse</item>
+    </style>
+    <style name="SpinKitView.Large.MultiplePulseRing" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulseRing</item>
+    </style>
+    <style name="SpinKitView.Large.Pulse" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Pulse</item>
+    </style>
+    <style name="SpinKitView.Large.PulseRing" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">PulseRing</item>
+    </style>
+    <style name="SpinKitView.Large.RotatingCircle" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingCircle</item>
+    </style>
+    <style name="SpinKitView.Large.RotatingPlane" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingPlane</item>
+    </style>
+    <style name="SpinKitView.Large.ThreeBounce" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ThreeBounce</item>
+    </style>
+    <style name="SpinKitView.Large.WanderingCubes" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">WanderingCubes</item>
+    </style>
+    <style name="SpinKitView.Large.Wave" parent="@style/SpinKitView.Large">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Wave</item>
+    </style>
+    <style name="SpinKitView.MultiplePulse" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulse</item>
+    </style>
+    <style name="SpinKitView.MultiplePulseRing" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulseRing</item>
+    </style>
+    <style name="SpinKitView.Pulse" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Pulse</item>
+    </style>
+    <style name="SpinKitView.PulseRing" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">PulseRing</item>
+    </style>
+    <style name="SpinKitView.RotatingCircle" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingCircle</item>
+    </style>
+    <style name="SpinKitView.RotatingPlane" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingPlane</item>
+    </style>
+    <style name="SpinKitView.Small" parent="@style/SpinKitView">
+        <item name="android:maxWidth">16dp</item>
+        <item name="android:maxHeight">16dp</item>
+        <item name="android:minWidth">16dp</item>
+        <item name="android:minHeight">16dp</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="SpinKitView.Small.ChasingDots" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ChasingDots</item>
+    </style>
+    <style name="SpinKitView.Small.Circle" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Circle</item>
+    </style>
+    <style name="SpinKitView.Small.CubeGrid" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">CubeGrid</item>
+    </style>
+    <style name="SpinKitView.Small.DoubleBounce" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">DoubleBounce</item>
+    </style>
+    <style name="SpinKitView.Small.FadingCircle" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FadingCircle</item>
+    </style>
+    <style name="SpinKitView.Small.FoldingCube" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">FoldingCube</item>
+    </style>
+    <style name="SpinKitView.Small.MultiplePulse" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulse</item>
+    </style>
+    <style name="SpinKitView.Small.MultiplePulseRing" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">MultiplePulseRing</item>
+    </style>
+    <style name="SpinKitView.Small.Pulse" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Pulse</item>
+    </style>
+    <style name="SpinKitView.Small.PulseRing" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">PulseRing</item>
+    </style>
+    <style name="SpinKitView.Small.RotatingCircle" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingCircle</item>
+    </style>
+    <style name="SpinKitView.Small.RotatingPlane" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">RotatingPlane</item>
+    </style>
+    <style name="SpinKitView.Small.ThreeBounce" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ThreeBounce</item>
+    </style>
+    <style name="SpinKitView.Small.WanderingCubes" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">WanderingCubes</item>
+    </style>
+    <style name="SpinKitView.Small.Wave" parent="@style/SpinKitView.Small">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Wave</item>
+    </style>
+    <style name="SpinKitView.ThreeBounce" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">ThreeBounce</item>
+    </style>
+    <style name="SpinKitView.WanderingCubes" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">WanderingCubes</item>
+    </style>
+    <style name="SpinKitView.Wave" parent="@style/SpinKitView">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="SpinKit_Style">Wave</item>
+    </style>
+    <style name="SpinnerTheme" parent="">
+        <item name="android:dropDownVerticalOffset">-1dp</item>
+        <item name="android:overlapAnchor">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.Dialog.NoActionBar" parent="@android:style/Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="windowActionBar">false</item>
+    </style>
+    <style name="Theme.Light.NoActionBar" parent="@style/carbon_Theme.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:dropDownListViewStyle">@style/MyDropDown</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="colorPrimaryDark">@android:color/black</item>
+        <item name="windowActionBar">false</item>
+    </style>
+    <style name="Theme.Light.NoActionBar.Pdf" parent="@style/Theme.Light.NoActionBar">
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.Login" parent="@style/Theme.MaterialComponents.Light.Bridge">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.MyApp" parent="@style/Theme.MaterialComponents.Light.Bridge">
+        <item name="android:focusableInTouchMode">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.NoPreviewWindow" parent="@style/Theme.Light.NoActionBar">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="ToolTipLayoutDefaultStyle" parent="">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_arrowRatio">1.4</item>
+        <item name="ttlm_backgroundColor">#eee6dfc5</item>
+        <item name="ttlm_cornerRadius">@dimen/ttlm_default_corner_radius</item>
+        <item name="ttlm_elevation">@dimen/ttlm_default_elevation</item>
+        <item name="ttlm_overlayStyle">@style/ToolTipOverlayDefaultStyle</item>
+        <item name="ttlm_padding">@dimen/ttlm_default_padding</item>
+        <item name="ttlm_strokeColor">@color/green</item>
+        <item name="ttlm_strokeWeight">@dimen/ttlm_default_stroke_weight</item>
+    </style>
+    <style name="ToolTipLayoutGrayStyle" parent="">
+        <item name="android:textAppearance">@style/TooltipGrayTextAppearance</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_arrowRatio">1.4</item>
+        <item name="ttlm_backgroundColor">@color/epub_setting_background_gray</item>
+        <item name="ttlm_cornerRadius">@dimen/ttlm_default_corner_radius</item>
+        <item name="ttlm_elevation">@dimen/ttlm_default_elevation</item>
+        <item name="ttlm_overlayStyle">@style/ToolTipOverlayDefaultStyle</item>
+        <item name="ttlm_padding">@dimen/ttlm_default_padding</item>
+        <item name="ttlm_strokeColor">@color/epub_setting_border_gray</item>
+        <item name="ttlm_strokeWeight">@dimen/ttlm_default_stroke_weight</item>
+    </style>
+    <style name="ToolTipLayoutNightStyle" parent="">
+        <item name="android:textAppearance">@style/TooltipNightTextAppearance</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_arrowRatio">1.4</item>
+        <item name="ttlm_backgroundColor">@color/epub_setting_background_night</item>
+        <item name="ttlm_cornerRadius">@dimen/ttlm_default_corner_radius</item>
+        <item name="ttlm_elevation">@dimen/ttlm_default_elevation</item>
+        <item name="ttlm_overlayStyle">@style/ToolTipOverlayDefaultStyle</item>
+        <item name="ttlm_padding">@dimen/ttlm_default_padding</item>
+        <item name="ttlm_strokeColor">@color/epub_setting_border_night</item>
+        <item name="ttlm_strokeWeight">@dimen/ttlm_default_stroke_weight</item>
+    </style>
+    <style name="ToolTipLayoutSepiaStyle" parent="">
+        <item name="android:textAppearance">@style/TooltipSepiaTextAppearance</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_arrowRatio">1.4</item>
+        <item name="ttlm_backgroundColor">@color/epub_setting_background_sepia</item>
+        <item name="ttlm_cornerRadius">@dimen/ttlm_default_corner_radius</item>
+        <item name="ttlm_elevation">@dimen/ttlm_default_elevation</item>
+        <item name="ttlm_overlayStyle">@style/ToolTipOverlayDefaultStyle</item>
+        <item name="ttlm_padding">@dimen/ttlm_default_padding</item>
+        <item name="ttlm_strokeColor">@color/epub_setting_border_sepia</item>
+        <item name="ttlm_strokeWeight">@dimen/ttlm_default_stroke_weight</item>
+    </style>
+    <style name="ToolTipLayoutWhiteStyle" parent="">
+        <item name="android:textAppearance">@style/TooltipWhiteTextAppearance</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_arrowRatio">1.4</item>
+        <item name="ttlm_backgroundColor">@color/epub_setting_background_white</item>
+        <item name="ttlm_cornerRadius">@dimen/ttlm_default_corner_radius</item>
+        <item name="ttlm_elevation">@dimen/ttlm_default_elevation</item>
+        <item name="ttlm_overlayStyle">@style/ToolTipOverlayDefaultStyle</item>
+        <item name="ttlm_padding">@dimen/ttlm_default_padding</item>
+        <item name="ttlm_strokeColor">@color/epub_setting_border_white</item>
+        <item name="ttlm_strokeWeight">@dimen/ttlm_default_stroke_weight</item>
+    </style>
+    <style name="ToolTipOverlayDefaultStyle" parent="">
+        <item name="android:layout_margin">8dp</item>
+        <item name="android:color">?attr/colorAccent</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="ttlm_duration">600</item>
+        <item name="ttlm_repeatCount">99</item>
+    </style>
+    <style name="TooltipGrayTextAppearance" parent="">
+        <item name="android:textColor">@color/epub_setting_text_secondary_night</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TooltipNightTextAppearance" parent="">
+        <item name="android:textColor">@color/epub_setting_text_secondary_night</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TooltipSepiaTextAppearance" parent="">
+        <item name="android:textColor">@color/epub_setting_text_secondary_sepia</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TooltipTextAppearance" parent="">
+        <item name="android:textSize">25sp</item>
+        <item name="android:textColor">@color/green</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TooltipWhiteTextAppearance" parent="">
+        <item name="android:textColor">@color/epub_setting_text_secondary_sepia</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="TransparentDialog" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Widget.Custom" parent="@android:style/Widget">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="bigGrayReverseRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_big_gray_reverse</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="blackRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_black</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="blackRatingBarMedium" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_black_medium</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="commentListGreenRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/comment_list_ratingbar_green</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="epubFontButtonStyle" parent="">
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:textColor">@drawable/design_radio_button_color</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:layout_width">-1</item>
+        <item name="android:layout_height">@dimen/action_bar_height</item>
+        <item name="android:button">@null</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="epubReaderFooterStyle" parent="">
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:paddingLeft">37dp</item>
+        <item name="android:paddingRight">37dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:height">@dimen/action_bar_height</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="epubReaderHeaderStyle" parent="">
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:ellipsize">3</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:paddingLeft">37dp</item>
+        <item name="android:paddingRight">37dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:height">@dimen/header_height</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="error_appearance" parent="@android:style/TextAppearance">
+        <item name="android:textSize">12sp</item>
+        <item name="android:layout_gravity">right</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="greenRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_green</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="lightTextInputAddEmail" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="startIconDrawable">@drawable/ic_email</item>
+    </style>
+    <style name="lightTextInputAddPhone" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="startIconDrawable">@drawable/ic_phone</item>
+    </style>
+    <style name="lightTextInputLayout" parent="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxStrokeColor">@color/gray_dark</item>
+        <item name="boxStrokeWidth">0.2dp</item>
+        <item name="boxStrokeWidthFocused">0.5dp</item>
+        <item name="hintTextColor">@color/gray_dark</item>
+    </style>
+    <style name="lightTextInputLoginEmail" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="startIconDrawable">@drawable/ic_phone_email</item>
+    </style>
+    <style name="lightTextInputOtp" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="startIconDrawable">@drawable/ic_confirm_code</item>
+    </style>
+    <style name="lightTextInputPass" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="endIconDrawable">@drawable/password_toggle_drawable</item>
+        <item name="endIconMode">password_toggle</item>
+        <item name="startIconDrawable">@drawable/ic_change_pass</item>
+    </style>
+    <style name="lightTextInputUserName" parent="@style/lightTextInputLayout">
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="startIconDrawable">@drawable/bottom_navigation_profile</item>
+    </style>
+    <style name="mediumGrayNoEmptyRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_medium_gray_no_empty</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="mediumGrayRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_medium_gray</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="mediumGreenRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:gravity">0x10</item>
+        <item name="android:progressDrawable">@drawable/ratingbar_medium_green</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="player_controller_accessories_text" parent="">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">0x0</item>
+        <item name="android:textColor">@color/cl_text_light_1</item>
+        <item name="android:fontFamily">@font/iran_yekan_mobile_regular</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="ply_info" parent="">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">0x0</item>
+        <item name="android:textColor">@color/cl_text_light_1</item>
+        <item name="android:fontFamily">@font/iran_yekan_mobile_regular</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="ply_part_info" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/cl_text_light_1</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+        <item name="android:alpha">0.4</item>
+        <item name="android:fontFamily">@font/iran_yekan_mobile_regular</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="smallGrayRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_small_gray</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="smallWhiteRatingBar" parent="@android:style/Widget.RatingBar">
+        <item name="android:progressDrawable">@drawable/ratingbar_small__white</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

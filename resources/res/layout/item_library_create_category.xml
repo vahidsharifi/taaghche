@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/lnlCreateCategory"
+    android:background="@color/background_color"
+    android:paddingTop="@dimen/new_small_padding"
+    android:paddingBottom="@dimen/new_small_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:carbon_elevation="0.5dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintLeft_toLeftOf="parent"
+    app:layout_constraintRight_toRightOf="parent">
+    <ir.mservices.presentation.views.ButtonWithLoading
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/white"
+        android:ellipsize="end"
+        android:id="@+id/btnCreateCategory"
+        android:background="@drawable/design_bookdetails"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginLeft="@dimen/new_large_padding"
+        android:layout_marginRight="@dimen/new_large_padding"
+        android:maxLines="1"
+        app:bl_progressBarColor="@color/white"
+        app:bl_progressBarWidth="1dp"
+        app:bl_progressIndeterminate="true"
+        app:bl_text="@string/library_create_category"/>
+</carbon.widget.LinearLayout>

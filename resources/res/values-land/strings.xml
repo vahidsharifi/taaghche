@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="no_connection_library">کتاب‌های دانلودشده را بدون اینترنت می‌توانی مطالعه کنی.</string>
+    <string name="orientation">landscape</string>
+</resources>

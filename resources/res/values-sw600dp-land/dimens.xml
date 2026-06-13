@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="widget_book_item_height">132dp</dimen>
+    <dimen name="widget_book_item_width">84dp</dimen>
+    <dimen name="widget_min_height">64dp</dimen>
+</resources>

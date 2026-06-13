@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/Theme.MyApp"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/rootLayout"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.views.TextInputLayout
+        android:textColorHint="@color/gray"
+        android:id="@+id/txtUserNameInputLayout"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_padding"
+        style="@style/lightTextInputUserName">
+        <ir.mservices.presentation.views.EditText
+            android:textSize="@dimen/text_size_small"
+            android:textColor="@color/text_primary"
+            android:gravity="start|center_vertical"
+            android:id="@+id/edtUserNameInputLayout"
+            android:paddingLeft="@dimen/large_padding"
+            android:paddingRight="@dimen/large_padding"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:hint=""
+            android:maxLines="1"
+            android:inputType="textVisiblePassword"
+            android:imeOptions="actionDone"
+            android:textCursorDrawable="@drawable/cursor"/>
+    </ir.mservices.presentation.views.TextInputLayout>
+    <ir.mservices.presentation.views.ButtonWithLoading
+        android:id="@+id/buttonUserNameLoading"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/large_padding"
+        android:layout_marginBottom="@dimen/xlarge_padding"
+        app:bl_endColor="@color/green_light"
+        app:bl_radius="@dimen/xlarge_padding"
+        app:bl_startColor="@color/green"
+        app:bl_text="@string/register"/>
+</LinearLayout>

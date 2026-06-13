@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:tag="layout/item_card_loading_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="15dp"
+    android:layout_marginTop="15dp"
+    android:layout_marginRight="15dp">
+    <ProgressBar
+        android:layout_gravity="center"
+        android:layout_width="25dp"
+        android:layout_height="25dp"/>
+</carbon.widget.FrameLayout>

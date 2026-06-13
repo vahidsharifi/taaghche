@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/carbon_snackbarContent"
+    android:background="?attr/carbon_colorBackgroundInverse"
+    android:paddingLeft="24dp"
+    android:paddingRight="8dp"
+    android:fitsSystemWindows="false"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:maxWidth="568dp"
+    android:maxHeight="80dp"
+    android:minWidth="288dp"
+    android:minHeight="48dp"
+    android:paddingStart="24dp"
+    android:paddingEnd="8dp">
+    <carbon.widget.TextView
+        android:textAppearance="?attr/carbon_textAppearanceBody2Inverse"
+        android:gravity="center_vertical"
+        android:id="@+id/carbon_messageText"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:maxLines="2"
+        android:layout_weight="1"/>
+    <carbon.widget.Button
+        android:id="@+id/carbon_actionButton"
+        android:visibility="invisible"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="6dp"
+        style="@style/carbon_Button.Flat.Colored.Inverse"/>
+</merge>

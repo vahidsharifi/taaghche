@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:tag="layout/fragment_invitation_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:layout_behavior="@string/appbar_scrolling_view_behavior">
+    <com.google.android.material.tabs.TabLayout
+        android:textSize="@dimen/tab_text_size"
+        android:textColor="@color/gray_dark"
+        android:id="@+id/tabLayout"
+        android:background="@color/background_color"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_btn"
+        app:tabBackground="@drawable/selector_tab_indicator"
+        app:tabGravity="center"
+        app:tabIndicator="@android:color/transparent"
+        app:tabMinWidth="120dp"
+        app:tabMode="fixed"
+        app:tabRippleColor="@color/green"
+        style="@style/Widget.MaterialComponents.TabLayout.Colored"/>
+    <View
+        android:id="@+id/divider"
+        android:background="@color/divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_divider"/>
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

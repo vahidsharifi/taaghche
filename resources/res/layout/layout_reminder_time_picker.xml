@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="30sp"
+        android:textColor="@color/cl_text_light_1"
+        android:gravity="center"
+        android:id="@+id/txtTimePickerColon"
+        android:layout_width="8dp"
+        android:layout_height="wrap_content"
+        android:text="@string/reminder_colon"
+        app:fontFamily="@font/iran_yekan_mobile_regular"
+        app:layout_constraintBottom_toBottomOf="@+id/crvMinutePicker"
+        app:layout_constraintLeft_toRightOf="@+id/crvHourPicker"
+        app:layout_constraintRight_toLeftOf="@+id/crvMinutePicker"
+        app:layout_constraintTop_toTopOf="@+id/crvMinutePicker"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/crvHourPicker"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginRight="12dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@+id/txtTimePickerColon"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/crvMinutePicker"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@+id/txtTimePickerColon"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

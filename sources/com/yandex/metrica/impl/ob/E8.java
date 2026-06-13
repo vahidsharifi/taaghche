@@ -1,0 +1,8 @@
+package com.yandex.metrica.impl.ob;
+
+/* JADX INFO: loaded from: classes2.dex */
+public enum E8 {
+    CLIENT,
+    SERVICE,
+    AUTO_INAPP
+}

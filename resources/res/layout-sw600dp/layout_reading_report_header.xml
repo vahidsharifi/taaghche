@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/imgReportCollapseIcon"
+        android:padding="2dp"
+        android:layout_width="13dp"
+        android:layout_height="13dp"
+        app:layout_constraintBottom_toBottomOf="@+id/txtReportHeaderTitle"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/txtReportHeaderTitle"
+        app:srcCompat="@drawable/ic_reading_time_collapsed"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="18sp"
+        android:textColor="@color/cl_text_light_1"
+        android:id="@+id/txtReportHeaderTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="6dp"
+        android:text="@string/reading_report"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/iran_yekan_mobile_bold"
+        app:layout_constraintRight_toLeftOf="@+id/imgReportCollapseIcon"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <androidx.appcompat.widget.AppCompatTextView
+        android:textSize="13sp"
+        android:textColor="@color/cl_text_light_2"
+        android:id="@+id/txtReportHeaderSubtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/manage_reading_time"
+        android:fontFamily="@font/iran_yekan_mobile_regular"
+        app:layout_constraintTop_toBottomOf="@+id/txtReportHeaderTitle"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

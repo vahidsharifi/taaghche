@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/categories_item_root"
+    android:tag="layout/item_quick_links_shimmer_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/parent"
+        android:paddingLeft="@dimen/new_large_padding"
+        android:paddingRight="@dimen/new_large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="50dp">
+        <carbon.widget.FrameLayout
+            android:textColor="@color/text_secondary"
+            android:ellipsize="end"
+            android:gravity="right"
+            android:id="@+id/shmrTxtTitle"
+            android:background="@color/cl_light_grey"
+            android:layout_width="50dp"
+            android:layout_height="12dp"
+            android:layout_marginRight="13dp"
+            android:text=""
+            android:maxLines="1"
+            android:layout_weight="1"
+            app:carbon_cornerRadius="4dp"/>
+        <carbon.widget.FrameLayout
+            android:id="@+id/shmrImgBook"
+            android:background="@color/cl_grey_shimmer_light"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            app:carbon_cornerRadius="4dp"/>
+    </LinearLayout>
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/catDivider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_divider"/>
+</FrameLayout>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:tag="layout/bottomsheet_multiple_device_0"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_dark"
+        android:gravity="center_horizontal"
+        android:id="@+id/header"
+        android:paddingLeft="@dimen/new_small_padding"
+        android:paddingTop="@dimen/new_small_padding"
+        android:paddingRight="@dimen/new_small_padding"
+        android:paddingBottom="@dimen/new_small_padding"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:lineSpacingExtra="3sp"
+        android:lineSpacingMultiplier="0.9"
+        app:layout_constraintLeft_toLeftOf="@+id/btnDeviceManagement"
+        app:layout_constraintRight_toRightOf="@+id/btnDeviceManagement"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ir.mservices.presentation.views.ButtonWithLoading
+        android:id="@+id/btnDeviceManagement"
+        android:layout_width="@dimen/login_bottomSheet_width"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/new_small_padding"
+        android:layout_marginBottom="@dimen/large_padding"
+        app:bl_endColor="@color/green"
+        app:bl_height="40dp"
+        app:bl_radius="@dimen/xlarge_padding"
+        app:bl_startColor="@color/green"
+        app:layout_constraintBottom_toTopOf="@+id/btnLoginLoading"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/header"/>
+    <ir.mservices.presentation.views.ButtonWithLoading
+        android:id="@+id/btnLoginLoading"
+        android:background="@drawable/design_btn_green_border_rounded_password"
+        android:layout_width="@dimen/login_bottomSheet_width"
+        android:layout_height="40dp"
+        android:layout_marginBottom="@dimen/large_padding"
+        app:bl_height="40dp"
+        app:bl_textColor="@color/green"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

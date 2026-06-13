@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/rl"
+    android:paddingLeft="@dimen/new_half_large_padding"
+    android:layout_width="match_parent"
+    android:layout_height="50dp">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_dark"
+        android:gravity="center"
+        android:id="@+id/bottomSheetItemTitle"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"/>
+    <ImageView
+        android:id="@+id/bottomSheetItemImage"
+        android:padding="@dimen/new_half_large_padding"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:src="@drawable/ic_cancel_dark"
+        android:scaleType="centerInside"
+        android:contentDescription="@null"/>
+    <ir.mservices.presentation.views.CheckBox
+        android:id="@+id/bottomSheetItemCheckBox"
+        android:padding="@dimen/new_half_large_padding"
+        android:layout_width="50dp"
+        android:layout_height="50dp"/>
+</LinearLayout>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:id="@+id/extensionLayout"
+    android:background="@drawable/design_bottom_sheet_bg"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:gravity="center"
+        android:id="@+id/txtGenreMessage"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/new_large_padding"
+        android:layout_marginBottom="@dimen/new_medium_padding"
+        android:lineSpacingExtra="5dp"/>
+    <ir.mservices.presentation.views.ButtonWithLoading
+        android:id="@+id/btnSelectGenre"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/medium_padding"
+        android:layout_marginBottom="@dimen/large_padding"
+        app:bl_endColor="@color/green"
+        app:bl_radius="@dimen/xlarge_padding"
+        app:bl_startColor="@color/green"
+        app:bl_text="متوجه شدم"/>
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt"
+    android:height="1021dp"
+    android:width="630dp"
+    android:viewportWidth="630"
+    android:viewportHeight="1021">
+    <path
+        android:fillColor="@drawable/_ic_login_background__0_res_0x7f080006"
+        android:pathData="M0,0h630v1021h-630z"
+        android:strokeAlpha="0.24"
+        android:fillAlpha="0.24"/>
+    <group>
+        <clip-path android:pathData="M0,0h630v1021h-630z"/>
+        <path
+            android:fillColor="#f9af55"
+            android:pathData="M797.19,925.72c-83.88,-4.39 -163.1,-48.27 -293.58,-48.27s-329.79,124.36 -488.23,144.11 781.8,9.46 781.8,9.46Z"
+            android:strokeAlpha="0.11"
+            android:fillAlpha="0.11"/>
+        <path
+            android:fillColor="#f9af55"
+            android:pathData="M697.61,938.5c-73.26,-4.29 -292.5,-88 -420.37,-52.15s-225.05,130.63 -363.43,149.92 783.8,-23.4 783.8,-23.4Z"
+            android:strokeAlpha="0.11"
+            android:fillAlpha="0.11"/>
+    </group>
+</vector>

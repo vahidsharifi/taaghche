@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/roots"
+    android:tag="layout-land/no_item_pagination_0"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="175dp"
+        android:layout_height="140dp"
+        android:layout_marginTop="@dimen/new_small_padding"
+        android:src="@drawable/no_gift_light"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_semi_small"
+        android:textColor="@color/text_dark"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/title"
+        android:paddingLeft="@dimen/new_small_padding"
+        android:paddingRight="@dimen/new_small_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/no_link_invitation"
+        app:isBold="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/icon"
+        app:layout_constraintVertical_bias="0.1"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/panelLayout"
+    android:layout_width="79dp"
+    android:layout_height="69dp"
+    android:layout_marginLeft="@dimen/new_small_padding"
+    android:layout_marginRight="@dimen/new_small_padding"
+    android:weightSum="1">
+    <carbon.widget.TextView
+        android:textColor="@color/text_third"
+        android:gravity="center"
+        android:id="@+id/panelTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-7dp"
+        android:text="@string/categories"
+        android:maxLines="1"
+        app:carbon_autoSizeMaxTextSize="@dimen/text_size_mini"
+        app:carbon_autoSizeMinTextSize="@dimen/text_size_micro"
+        app:carbon_autoSizeText="uniform"
+        app:carbon_font="@font/nazanintar"/>
+    <ImageView
+        android:id="@+id/panelImage"
+        android:layout_width="@dimen/book_info_icon_size"
+        android:layout_height="@dimen/book_info_icon_size"
+        android:src="@drawable/ic_action_toc"
+        android:scaleType="fitCenter"
+        android:layout_weight="1"/>
+    <carbon.widget.TextView
+        android:textColor="@color/text_dark"
+        android:gravity="center"
+        android:id="@+id/panelBottomText"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="-3dp"
+        android:text="@string/table_of_content"
+        android:maxLines="1"
+        app:carbon_autoSizeMaxTextSize="@dimen/text_size_mini"
+        app:carbon_autoSizeMinTextSize="@dimen/text_size_micro"
+        app:carbon_autoSizeText="uniform"
+        app:carbon_font="@font/nazanintar"/>
+</LinearLayout>

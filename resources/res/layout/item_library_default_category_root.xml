@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@drawable/design_box_bg_gradient"
+    android:paddingTop="@dimen/new_small_padding"
+    android:paddingBottom="@dimen/new_small_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_dark"
+        android:gravity="right"
+        android:id="@+id/headerContentTitle"
+        android:paddingLeft="@dimen/new_large_padding"
+        android:paddingRight="@dimen/new_large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/new_small_padding"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcvLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/new_small_padding"/>
+</LinearLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/actionBar"
+    android:tag="layout/select_interest_actionbar_0"
+    android:visibility="visible"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_large"
+        android:textColor="@color/text_dark"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:id="@+id/actionBarTitle"
+        android:paddingLeft="@dimen/new_small_padding"
+        android:paddingRight="@dimen/new_small_padding"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/action_bar_height"
+        android:maxLines="1"
+        android:layout_weight="1"
+        app:isBold="true"/>
+    <ImageView
+        android:layout_gravity="top|right"
+        android:id="@+id/actionBarRightArrow"
+        android:background="@drawable/design_action_bar_item_background"
+        android:padding="20dp"
+        android:layout_width="@dimen/action_bar_height"
+        android:layout_height="@dimen/action_bar_height"
+        android:layout_marginRight="6dp"
+        android:layout_marginBottom="5dp"
+        android:src="@drawable/ic_line_arrow_left_black"
+        android:contentDescription="@null"
+        android:rotationY="180"
+        android:elevation="4dp"/>
+</carbon.widget.LinearLayout>

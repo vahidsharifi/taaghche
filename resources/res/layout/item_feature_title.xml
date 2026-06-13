@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ir.mservices.presentation.TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/text_size_medium"
+    android:textColor="@color/text_light_third"
+    android:gravity="center"
+    android:id="@+id/txtFeatureTitle"
+    android:background="@color/main_color_light"
+    android:paddingLeft="@dimen/large_padding"
+    android:paddingRight="@dimen/large_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:height="@dimen/action_bar_height"/>

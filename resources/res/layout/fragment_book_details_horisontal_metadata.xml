@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:id="@+id/bookDetailsTopCellLayout"
+    android:paddingTop="@dimen/new_large_padding"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/panel_recycler_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <View
+        android:id="@+id/divider_under_medadata"
+        android:background="@color/divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_divider"
+        android:layout_marginLeft="@dimen/new_large_padding"
+        android:layout_marginTop="@dimen/new_large_padding"
+        android:layout_marginRight="@dimen/new_large_padding"/>
+</LinearLayout>

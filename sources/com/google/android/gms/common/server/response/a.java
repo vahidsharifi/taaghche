@@ -1,0 +1,13 @@
+package com.google.android.gms.common.server.response;
+
+import androidx.annotation.Nullable;
+import java.io.BufferedReader;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class a implements i<Integer> {
+    @Override // com.google.android.gms.common.server.response.i
+    @Nullable
+    public final /* synthetic */ Integer a(FastParser fastParser, BufferedReader bufferedReader) {
+        return Integer.valueOf(fastParser.e(bufferedReader));
+    }
+}

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frame"
+    android:background="@color/background_color"
+    android:clipToPadding="false"
+    android:layout_width="72dp"
+    android:layout_height="80dp"
+    android:layout_marginTop="@dimen/new_small_padding"
+    android:layout_marginBottom="@dimen/new_small_padding"
+    app:carbon_cornerRadius="8dp"
+    app:carbon_elevation="3dp">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/imgCategory"
+            android:padding="@dimen/new_micro_padding"
+            android:layout_width="37dp"
+            android:layout_height="37dp"
+            android:src="@drawable/ds_ebooks"
+            android:scaleType="centerInside"
+            android:contentDescription="@null"/>
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_micro"
+            android:textColor="@color/text_primary"
+            android:gravity="center"
+            android:id="@+id/txtCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:isBold="true"/>
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_micro"
+            android:textColor="@color/text_primary"
+            android:gravity="center"
+            android:id="@+id/txtTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="کتاب الکترونیک"
+            app:isBold="true"/>
+    </LinearLayout>
+</carbon.widget.FrameLayout>

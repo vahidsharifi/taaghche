@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/height_btn_download_large">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginRight="@dimen/new_micro_padding"
+        android:src="@mipmap/ic_ebook_green"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_large"
+        android:textColor="@color/green"
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-2.25dp"
+        android:text="@string/sample"/>
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingTop="@dimen/new_micro_padding"
+    android:paddingBottom="@dimen/new_large_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_mini"
+        android:textColor="@color/text_dark"
+        android:id="@+id/bookCoverPrice"
+        android:background="@drawable/design_price_border_rounded"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sample_price"
+        android:maxLines="1"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_mini"
+        android:textColor="@color/text_third"
+        android:id="@+id/bookCoverBeforeOffPrice"
+        android:paddingLeft="8dp"
+        android:paddingRight="8dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="@string/sample_price"
+        android:maxLines="1"/>
+</LinearLayout>

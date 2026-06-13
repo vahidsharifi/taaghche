@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:clipToPadding="true"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/action_bar_height">
+    <View
+        android:layout_gravity="bottom"
+        android:id="@+id/divider"
+        android:background="@color/divider"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/height_divider"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_large"
+        android:textColor="@color/green"
+        android:gravity="center"
+        android:id="@+id/title"
+        android:paddingLeft="@dimen/xlarge_padding"
+        android:paddingTop="@dimen/large_padding"
+        android:paddingRight="@dimen/xlarge_padding"
+        android:paddingBottom="@dimen/large_padding"
+        android:visibility="visible"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:isBold="true"/>
+</FrameLayout>

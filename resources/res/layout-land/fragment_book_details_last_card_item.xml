@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/bookDetailsTopCellLayout"
+    android:tag="layout-land/fragment_book_details_last_card_item_0"
+    android:clickable="false"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/image"
+        android:layout_width="210dp"
+        android:layout_height="210dp"
+        android:src="@drawable/bookdetails_listlast_card_image_light"/>
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/button"
+        android:layout_width="180dp"
+        android:layout_height="40dp"
+        android:layout_marginLeft="20dp"
+        app:cardBackgroundColor="@color/green"
+        app:cardCornerRadius="20dp">
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/white"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:text="@string/more_books"/>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

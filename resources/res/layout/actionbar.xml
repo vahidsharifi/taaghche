@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/rootView"
+    android:tag="layout/actionbar_0"
+    android:paddingBottom="6dp"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/actionBarBg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="#ffffff"
+        app:cardElevation="3dp"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/closeImage"
+        android:padding="18dp"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginRight="2dp"
+        android:src="@drawable/ic_close"
+        android:contentDescription="@null"/>
+</FrameLayout>

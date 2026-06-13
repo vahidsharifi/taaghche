@@ -1,0 +1,9 @@
+package com.google.android.gms.maps.internal;
+
+import android.os.IInterface;
+import com.google.android.gms.maps.model.StreetViewPanoramaOrientation;
+
+/* JADX INFO: loaded from: classes2.dex */
+public interface zzbp extends IInterface {
+    void zzb(StreetViewPanoramaOrientation streetViewPanoramaOrientation);
+}

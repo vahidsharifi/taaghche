@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/action_bar_height">
+    <ImageView
+        android:id="@+id/librarySearchImg"
+        android:padding="18dp"
+        android:layout_width="@dimen/action_bar_height"
+        android:layout_height="@dimen/action_bar_height"
+        android:layout_marginLeft="6dp"
+        android:src="@drawable/bottom_navigation_search"/>
+    <ir.mservices.presentation.views.EditText
+        android:textSize="@dimen/text_size_medium"
+        android:textColor="@color/text_primary"
+        android:gravity="center"
+        android:id="@+id/librarySearchEdittext"
+        android:background="@color/transparent"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:hint="@string/library_search"
+        android:maxLines="1"
+        android:layout_weight="1"
+        android:inputType="text"
+        android:imeOptions="actionDone"/>
+    <ImageView
+        android:id="@+id/librarySearchBack"
+        android:padding="20dp"
+        android:layout_width="@dimen/action_bar_height"
+        android:layout_height="@dimen/action_bar_height"
+        android:layout_marginRight="6dp"
+        android:src="@drawable/ic_line_arrow_left_black"
+        android:rotation="180"/>
+</LinearLayout>

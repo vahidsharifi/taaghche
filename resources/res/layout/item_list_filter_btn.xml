@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<carbon.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/llItemListFilterContainer"
+    android:paddingLeft="12dp"
+    android:paddingRight="4dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_mini"
+        android:textColor="@color/text_dark"
+        android:gravity="center_vertical"
+        android:id="@+id/itemListFilterBtnTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="4dp"
+        android:text="@string/last_opened_date"
+        android:includeFontPadding="false"/>
+    <ImageView
+        android:gravity="center"
+        android:id="@+id/itemListFilterBtnIcon"
+        android:padding="7dp"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        app:srcCompat="@drawable/ic_sort"/>
+</carbon.widget.LinearLayout>

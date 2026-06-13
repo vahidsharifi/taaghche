@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ir.mservices.presentation.TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textSize="@dimen/text_size_semi_extra_large"
+    android:textColor="@color/green"
+    android:ellipsize="end"
+    android:gravity="center"
+    android:id="@+id/txtDeviceTitle"
+    android:background="@drawable/design_btn_green_list_item"
+    android:paddingLeft="@dimen/large_padding"
+    android:paddingTop="@dimen/medium_padding"
+    android:paddingRight="@dimen/large_padding"
+    android:paddingBottom="@dimen/medium_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/action_bar_height"
+    android:maxLines="2"/>

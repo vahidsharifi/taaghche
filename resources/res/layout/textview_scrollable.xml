@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:textAppearance="?android:attr/textAppearanceLarge"
+    android:scrollbarThumbVertical="@drawable/scrollbar"
+    android:scrollbarAlwaysDrawVerticalTrack="true"
+    android:scrollbarStyle="outsideOverlay"
+    android:textSize="25sp"
+    android:gravity="center_vertical"
+    android:id="@+id/text1"
+    android:scrollbars="vertical"
+    android:clipToPadding="false"
+    android:layout_width="match_parent"
+    android:layout_height="?android:attr/listPreferredItemHeight"
+    android:scrollbarFadeDuration="0"
+    android:fadeScrollbars="false"/>

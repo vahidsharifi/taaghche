@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@android:id/empty"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/icon"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/no_net"
+        android:scaleType="fitXY"
+        android:contentDescription="@null"
+        android:alpha="0.4"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:padding="@dimen/new_large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/network_error_message"/>
+    <carbon.widget.TextView
+        android:textSize="@dimen/text_size_small"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:id="@+id/retry"
+        android:background="@drawable/design_bookdetails"
+        android:layout_width="150dp"
+        android:layout_height="30dp"
+        android:text="@string/retry"
+        android:elevation="3dp"
+        app:carbon_cornerRadius="15dp"
+        app:carbon_font="@font/nazanintar"/>
+</LinearLayout>

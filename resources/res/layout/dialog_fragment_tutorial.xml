@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:id="@+id/tutorial_background"
+        android:background="@color/dialog_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"/>
+    <LinearLayout
+        android:layout_gravity="bottom"
+        android:orientation="vertical"
+        android:id="@+id/tutorial_dialog_container"
+        android:background="@color/white"
+        android:padding="@dimen/large_padding"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/text_primary"
+            android:gravity="top|center_horizontal"
+            android:id="@+id/tutorial_textview_des"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <ir.mservices.presentation.TextView
+            android:textSize="@dimen/text_size_medium"
+            android:textColor="@color/green"
+            android:gravity="center"
+            android:id="@+id/tutorial_textview_ok"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+</FrameLayout>

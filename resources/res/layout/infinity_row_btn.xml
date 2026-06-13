@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="65dp">
+    <FrameLayout
+        android:id="@+id/progressbar"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <ir.mservices.presentation.LProgressWheel
+            android:layout_gravity="center"
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            app:matProg_barColor="@color/green"
+            app:matProg_barWidth="1dp"
+            app:matProg_progressIndeterminate="true"/>
+    </FrameLayout>
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="10dp"
+        android:layout_height="10dp"
+        android:layout_marginRight="@dimen/new_micro_padding"
+        app:srcCompat="@drawable/ic_arrow_left_green"/>
+    <ir.mservices.presentation.TextView
+        android:textSize="@dimen/text_size_medium"
+        android:textColor="@color/green"
+        android:id="@+id/download_from_infinity_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginRight="@dimen/new_small_padding"
+        android:text="@string/download_from_infinity"/>
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginRight="@dimen/new_extra_large_padding"
+        app:srcCompat="@drawable/ic_unlimited_green"/>
+</LinearLayout>

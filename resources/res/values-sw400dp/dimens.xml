@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="carouselBookHeight">148dp</dimen>
+    <dimen name="carouselBookWidth">100dp</dimen>
+    <dimen name="height_btn_download_large">54dp</dimen>
+    <dimen name="height_search_fragment">220dp</dimen>
+    <dimen name="login_bottomSheet_width">320dp</dimen>
+    <dimen name="login_profile_button_width">280dp</dimen>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.widget.LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:id="@+id/parent"
+    android:tag="layout/item_search_suggestion_0"
+    android:background="@drawable/bg_ripple_search_item_light"
+    android:paddingLeft="@dimen/new_large_padding"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="50dp"
+    android:paddingStart="@dimen/new_large_padding">
+    <ir.mservices.presentation.TextView
+        android:textColor="@color/text_secondary"
+        android:ellipsize="end"
+        android:gravity="right"
+        android:id="@+id/txtTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/new_small_padding"
+        android:text=""
+        android:maxLines="1"
+        android:layout_weight="1"/>
+    <android.widget.ImageView
+        android:id="@+id/imgSrc"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginRight="@dimen/new_large_padding"
+        android:layout_marginEnd="@dimen/new_large_padding"/>
+    <ir.mservices.presentation.BookCoverImageView
+        android:id="@+id/imgBook"
+        android:layout_width="40dp"
+        android:layout_height="59dp"
+        android:layout_marginLeft="@dimen/new_small_padding"
+        android:layout_marginTop="@dimen/new_small_padding"
+        android:layout_marginRight="@dimen/new_large_padding"
+        android:layout_marginBottom="@dimen/new_small_padding"
+        android:scaleType="centerInside"
+        android:layout_marginStart="@dimen/new_small_padding"
+        android:layout_marginEnd="@dimen/new_large_padding"
+        app:imageWidth="50dp"/>
+</android.widget.LinearLayout>
